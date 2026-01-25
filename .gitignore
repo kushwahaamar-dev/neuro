@@ -1,0 +1,4 @@
+# Large dataset folder
+\[Public\] Dataset + Challenge Statement/Dataset/
+__pycache__/
+*.DS_Store

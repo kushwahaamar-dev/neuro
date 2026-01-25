@@ -1,0 +1,154 @@
+2026-01-24 21:09:31,501 - train_x - INFO - Using device: mps
+2026-01-24 21:09:32,754 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:10:30,184 - train_x - ERROR - ROCKET failed: Found array with dim 3, while dim <= 2 is required by RidgeClassifierCV.
+2026-01-24 21:10:30,184 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:27:55,357 - train_x - INFO - Using device: mps
+2026-01-24 21:27:56,601 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:28:48,167 - train_x - ERROR - ROCKET failed: Found array with dim 3, while dim <= 2 is required by RidgeClassifierCV.
+2026-01-24 21:28:48,167 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:39:14,296 - train_x - INFO - Using device: mps
+2026-01-24 21:39:15,554 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:39:15,554 - train_x - ERROR - ROCKET failed: cannot access local variable 'X_feats' where it is not associated with a value
+2026-01-24 21:39:15,554 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:39:36,594 - train_x - INFO - Using device: mps
+2026-01-24 21:39:37,980 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:40:59,571 - train_x - INFO - Ep 10 - Loss: 1.225 - Val Acc: 0.531 (Best: 0.531)
+2026-01-24 21:41:01,436 - train_x - ERROR - ROCKET failed: Found array with dim 3, while dim <= 2 is required by RidgeClassifierCV.
+2026-01-24 21:41:01,437 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:42:30,763 - train_x - INFO - Ep 20 - Loss: 1.167 - Val Acc: 0.565 (Best: 0.570)
+2026-01-24 21:43:36,149 - train_x - INFO - Using device: mps
+2026-01-24 21:43:37,999 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:44:54,831 - train_x - INFO - Ep 30 - Loss: 1.139 - Val Acc: 0.602 (Best: 0.602)
+2026-01-24 21:44:59,887 - train_x - ERROR - ROCKET failed: Found array with dim 3, while dim <= 2 is required by RidgeClassifierCV.
+2026-01-24 21:44:59,888 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:47:26,837 - train_x - INFO - Ep 40 - Loss: 1.109 - Val Acc: 0.608 (Best: 0.614)
+2026-01-24 21:48:27,643 - train_x - INFO - Using device: mps
+2026-01-24 21:48:29,206 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:49:38,889 - train_x - ERROR - ROCKET failed: Found array with dim 3, while dim <= 2 is required by RidgeClassifierCV.
+2026-01-24 21:49:38,889 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:50:50,511 - train_x - INFO - Using device: mps
+2026-01-24 21:50:52,007 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:51:50,634 - train_x - INFO - ROCKET Validation Acc: 0.3440
+2026-01-24 21:51:50,634 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:53:40,242 - train_x - INFO - Using device: mps
+2026-01-24 21:53:41,838 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 21:54:43,909 - train_x - INFO - ROCKET Validation Acc: 0.3440
+2026-01-24 21:54:43,910 - train_x - INFO - --- Training eegnet ---
+2026-01-24 21:54:58,191 - train_x - INFO - Ep 1 - Loss: 1.421 - Val Acc: 0.289 (Best: 0.289)
+2026-01-24 21:55:12,268 - train_x - INFO - Ep 2 - Loss: 1.379 - Val Acc: 0.375 (Best: 0.375)
+2026-01-24 21:55:26,327 - train_x - INFO - Ep 3 - Loss: 1.314 - Val Acc: 0.467 (Best: 0.467)
+2026-01-24 21:55:40,340 - train_x - INFO - Ep 4 - Loss: 1.255 - Val Acc: 0.512 (Best: 0.512)
+2026-01-24 21:55:54,360 - train_x - INFO - Ep 5 - Loss: 1.238 - Val Acc: 0.539 (Best: 0.539)
+2026-01-24 21:56:08,474 - train_x - INFO - Ep 6 - Loss: 1.221 - Val Acc: 0.563 (Best: 0.563)
+2026-01-24 21:56:22,540 - train_x - INFO - Ep 7 - Loss: 1.203 - Val Acc: 0.551 (Best: 0.563)
+2026-01-24 21:56:36,502 - train_x - INFO - Ep 8 - Loss: 1.184 - Val Acc: 0.570 (Best: 0.570)
+2026-01-24 21:56:50,401 - train_x - INFO - Ep 9 - Loss: 1.186 - Val Acc: 0.548 (Best: 0.570)
+2026-01-24 21:57:04,427 - train_x - INFO - Ep 10 - Loss: 1.180 - Val Acc: 0.571 (Best: 0.571)
+2026-01-24 21:57:18,525 - train_x - INFO - Ep 11 - Loss: 1.170 - Val Acc: 0.573 (Best: 0.573)
+2026-01-24 21:57:32,548 - train_x - INFO - Ep 12 - Loss: 1.170 - Val Acc: 0.573 (Best: 0.573)
+2026-01-24 21:57:46,634 - train_x - INFO - Ep 13 - Loss: 1.164 - Val Acc: 0.573 (Best: 0.573)
+2026-01-24 21:58:00,674 - train_x - INFO - Ep 14 - Loss: 1.159 - Val Acc: 0.590 (Best: 0.590)
+2026-01-24 21:58:14,763 - train_x - INFO - Ep 15 - Loss: 1.158 - Val Acc: 0.582 (Best: 0.590)
+2026-01-24 21:58:28,815 - train_x - INFO - Ep 16 - Loss: 1.156 - Val Acc: 0.593 (Best: 0.593)
+2026-01-24 21:58:42,897 - train_x - INFO - Ep 17 - Loss: 1.147 - Val Acc: 0.585 (Best: 0.593)
+2026-01-24 21:58:57,034 - train_x - INFO - Ep 18 - Loss: 1.154 - Val Acc: 0.583 (Best: 0.593)
+2026-01-24 21:59:11,090 - train_x - INFO - Ep 19 - Loss: 1.141 - Val Acc: 0.589 (Best: 0.593)
+2026-01-24 21:59:24,602 - train_x - INFO - Ep 20 - Loss: 1.129 - Val Acc: 0.586 (Best: 0.593)
+2026-01-24 21:59:38,676 - train_x - INFO - Ep 21 - Loss: 1.129 - Val Acc: 0.598 (Best: 0.598)
+2026-01-24 21:59:52,783 - train_x - INFO - Ep 22 - Loss: 1.131 - Val Acc: 0.592 (Best: 0.598)
+2026-01-24 22:00:06,851 - train_x - INFO - Ep 23 - Loss: 1.132 - Val Acc: 0.592 (Best: 0.598)
+2026-01-24 22:00:20,960 - train_x - INFO - Ep 24 - Loss: 1.126 - Val Acc: 0.590 (Best: 0.598)
+2026-01-24 22:00:35,074 - train_x - INFO - Ep 25 - Loss: 1.126 - Val Acc: 0.589 (Best: 0.598)
+2026-01-24 22:00:35,083 - train_x - INFO - eegnet Finished. Best Acc: 0.5976
+2026-01-24 22:00:35,083 - train_x - INFO - --- Training shallow ---
+2026-01-24 22:01:10,223 - train_x - INFO - Ep 1 - Loss: 1.452 - Val Acc: 0.343 (Best: 0.343)
+2026-01-24 22:01:45,554 - train_x - INFO - Ep 2 - Loss: 1.391 - Val Acc: 0.364 (Best: 0.364)
+2026-01-24 22:02:20,732 - train_x - INFO - Ep 3 - Loss: 1.337 - Val Acc: 0.401 (Best: 0.401)
+2026-01-24 22:02:55,996 - train_x - INFO - Ep 4 - Loss: 1.309 - Val Acc: 0.489 (Best: 0.489)
+2026-01-24 22:03:31,150 - train_x - INFO - Ep 5 - Loss: 1.295 - Val Acc: 0.446 (Best: 0.489)
+2026-01-24 22:04:06,324 - train_x - INFO - Ep 6 - Loss: 1.275 - Val Acc: 0.418 (Best: 0.489)
+2026-01-24 22:04:41,551 - train_x - INFO - Ep 7 - Loss: 1.271 - Val Acc: 0.454 (Best: 0.489)
+2026-01-24 22:05:16,661 - train_x - INFO - Ep 8 - Loss: 1.268 - Val Acc: 0.481 (Best: 0.489)
+2026-01-24 22:05:51,873 - train_x - INFO - Ep 9 - Loss: 1.248 - Val Acc: 0.502 (Best: 0.502)
+2026-01-24 22:06:26,865 - train_x - INFO - Ep 10 - Loss: 1.227 - Val Acc: 0.483 (Best: 0.502)
+2026-01-24 22:07:02,205 - train_x - INFO - Ep 11 - Loss: 1.220 - Val Acc: 0.548 (Best: 0.548)
+2026-01-24 22:07:37,266 - train_x - INFO - Ep 12 - Loss: 1.206 - Val Acc: 0.513 (Best: 0.548)
+2026-01-24 22:08:12,387 - train_x - INFO - Ep 13 - Loss: 1.192 - Val Acc: 0.574 (Best: 0.574)
+2026-01-24 22:08:47,454 - train_x - INFO - Ep 14 - Loss: 1.177 - Val Acc: 0.501 (Best: 0.574)
+2026-01-24 22:09:22,879 - train_x - INFO - Ep 15 - Loss: 1.157 - Val Acc: 0.563 (Best: 0.574)
+2026-01-24 22:09:57,734 - train_x - INFO - Ep 16 - Loss: 1.156 - Val Acc: 0.540 (Best: 0.574)
+2026-01-24 22:10:32,905 - train_x - INFO - Ep 17 - Loss: 1.116 - Val Acc: 0.555 (Best: 0.574)
+2026-01-24 22:11:07,996 - train_x - INFO - Ep 18 - Loss: 1.091 - Val Acc: 0.585 (Best: 0.585)
+2026-01-24 22:11:43,449 - train_x - INFO - Ep 19 - Loss: 1.073 - Val Acc: 0.592 (Best: 0.592)
+2026-01-24 22:12:18,401 - train_x - INFO - Ep 20 - Loss: 1.058 - Val Acc: 0.582 (Best: 0.592)
+2026-01-24 22:12:53,653 - train_x - INFO - Ep 21 - Loss: 1.053 - Val Acc: 0.598 (Best: 0.598)
+2026-01-24 22:13:28,763 - train_x - INFO - Ep 22 - Loss: 1.047 - Val Acc: 0.604 (Best: 0.604)
+2026-01-24 22:14:03,901 - train_x - INFO - Ep 23 - Loss: 1.020 - Val Acc: 0.600 (Best: 0.604)
+2026-01-24 22:14:38,837 - train_x - INFO - Ep 24 - Loss: 1.019 - Val Acc: 0.600 (Best: 0.604)
+2026-01-24 22:15:13,797 - train_x - INFO - Ep 25 - Loss: 1.020 - Val Acc: 0.598 (Best: 0.604)
+2026-01-24 22:15:13,805 - train_x - INFO - shallow Finished. Best Acc: 0.6036
+2026-01-24 23:02:26,419 - train_x - INFO - Using device: mps
+2026-01-24 23:02:27,776 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 23:03:35,438 - train_x - INFO - ROCKET Validation Acc: 0.3440
+2026-01-24 23:03:35,439 - train_x - INFO - --- Training eegnet ---
+2026-01-24 23:03:43,776 - train_x - INFO - Ep 1 - Loss: 1.421 - Val Acc: 0.289 (Best: 0.289)
+2026-01-24 23:03:51,768 - train_x - INFO - Ep 2 - Loss: 1.379 - Val Acc: 0.375 (Best: 0.375)
+2026-01-24 23:03:59,687 - train_x - INFO - Ep 3 - Loss: 1.314 - Val Acc: 0.467 (Best: 0.467)
+2026-01-24 23:04:07,594 - train_x - INFO - Ep 4 - Loss: 1.255 - Val Acc: 0.512 (Best: 0.512)
+2026-01-24 23:04:15,577 - train_x - INFO - Ep 5 - Loss: 1.238 - Val Acc: 0.538 (Best: 0.538)
+2026-01-24 23:04:23,428 - train_x - INFO - Ep 6 - Loss: 1.221 - Val Acc: 0.561 (Best: 0.561)
+2026-01-24 23:04:31,197 - train_x - INFO - Ep 7 - Loss: 1.203 - Val Acc: 0.552 (Best: 0.561)
+2026-01-24 23:04:38,924 - train_x - INFO - Ep 8 - Loss: 1.184 - Val Acc: 0.571 (Best: 0.571)
+2026-01-24 23:04:46,676 - train_x - INFO - Ep 9 - Loss: 1.186 - Val Acc: 0.548 (Best: 0.571)
+2026-01-24 23:04:54,469 - train_x - INFO - Ep 10 - Loss: 1.180 - Val Acc: 0.573 (Best: 0.573)
+2026-01-24 23:05:02,385 - train_x - INFO - Ep 11 - Loss: 1.170 - Val Acc: 0.575 (Best: 0.575)
+2026-01-24 23:05:10,312 - train_x - INFO - Ep 12 - Loss: 1.170 - Val Acc: 0.574 (Best: 0.575)
+2026-01-24 23:05:18,179 - train_x - INFO - Ep 13 - Loss: 1.164 - Val Acc: 0.571 (Best: 0.575)
+2026-01-24 23:05:26,136 - train_x - INFO - Ep 14 - Loss: 1.159 - Val Acc: 0.589 (Best: 0.589)
+2026-01-24 23:05:34,135 - train_x - INFO - Ep 15 - Loss: 1.158 - Val Acc: 0.581 (Best: 0.589)
+2026-01-24 23:05:42,155 - train_x - INFO - Ep 16 - Loss: 1.156 - Val Acc: 0.593 (Best: 0.593)
+2026-01-24 23:05:50,157 - train_x - INFO - Ep 17 - Loss: 1.147 - Val Acc: 0.583 (Best: 0.593)
+2026-01-24 23:05:58,165 - train_x - INFO - Ep 18 - Loss: 1.154 - Val Acc: 0.583 (Best: 0.593)
+2026-01-24 23:06:06,001 - train_x - INFO - Ep 19 - Loss: 1.141 - Val Acc: 0.589 (Best: 0.593)
+2026-01-24 23:06:13,772 - train_x - INFO - Ep 20 - Loss: 1.129 - Val Acc: 0.585 (Best: 0.593)
+2026-01-24 23:06:21,735 - train_x - INFO - Ep 21 - Loss: 1.129 - Val Acc: 0.595 (Best: 0.595)
+2026-01-24 23:06:30,260 - train_x - INFO - Ep 22 - Loss: 1.131 - Val Acc: 0.590 (Best: 0.595)
+2026-01-24 23:06:38,138 - train_x - INFO - Ep 23 - Loss: 1.132 - Val Acc: 0.593 (Best: 0.595)
+2026-01-24 23:06:49,059 - train_x - INFO - Ep 24 - Loss: 1.125 - Val Acc: 0.590 (Best: 0.595)
+2026-01-24 23:07:05,134 - train_x - INFO - Ep 25 - Loss: 1.126 - Val Acc: 0.592 (Best: 0.595)
+2026-01-24 23:07:05,144 - train_x - INFO - eegnet Finished. Best Acc: 0.5952
+2026-01-24 23:07:05,144 - train_x - INFO - --- Training shallow ---
+2026-01-24 23:07:43,033 - train_x - INFO - Ep 1 - Loss: 1.452 - Val Acc: 0.343 (Best: 0.343)
+2026-01-24 23:08:21,478 - train_x - INFO - Ep 2 - Loss: 1.391 - Val Acc: 0.364 (Best: 0.364)
+2026-01-24 23:08:59,660 - train_x - INFO - Ep 3 - Loss: 1.337 - Val Acc: 0.401 (Best: 0.401)
+2026-01-24 23:09:38,050 - train_x - INFO - Ep 4 - Loss: 1.309 - Val Acc: 0.489 (Best: 0.489)
+2026-01-24 23:10:16,302 - train_x - INFO - Ep 5 - Loss: 1.295 - Val Acc: 0.446 (Best: 0.489)
+2026-01-24 23:10:54,638 - train_x - INFO - Ep 6 - Loss: 1.275 - Val Acc: 0.418 (Best: 0.489)
+2026-01-24 23:11:32,993 - train_x - INFO - Ep 7 - Loss: 1.271 - Val Acc: 0.454 (Best: 0.489)
+2026-01-24 23:12:11,374 - train_x - INFO - Ep 8 - Loss: 1.268 - Val Acc: 0.481 (Best: 0.489)
+2026-01-24 23:12:49,694 - train_x - INFO - Ep 9 - Loss: 1.248 - Val Acc: 0.502 (Best: 0.502)
+2026-01-24 23:13:28,131 - train_x - INFO - Ep 10 - Loss: 1.227 - Val Acc: 0.483 (Best: 0.502)
+2026-01-24 23:14:06,190 - train_x - INFO - Ep 11 - Loss: 1.220 - Val Acc: 0.548 (Best: 0.548)
+2026-01-24 23:14:44,481 - train_x - INFO - Ep 12 - Loss: 1.206 - Val Acc: 0.513 (Best: 0.548)
+2026-01-24 23:15:22,899 - train_x - INFO - Ep 13 - Loss: 1.192 - Val Acc: 0.574 (Best: 0.574)
+2026-01-24 23:16:01,197 - train_x - INFO - Ep 14 - Loss: 1.177 - Val Acc: 0.501 (Best: 0.574)
+2026-01-24 23:16:39,279 - train_x - INFO - Ep 15 - Loss: 1.157 - Val Acc: 0.563 (Best: 0.574)
+2026-01-24 23:17:17,688 - train_x - INFO - Ep 16 - Loss: 1.156 - Val Acc: 0.540 (Best: 0.574)
+2026-01-24 23:17:55,776 - train_x - INFO - Ep 17 - Loss: 1.116 - Val Acc: 0.555 (Best: 0.574)
+2026-01-24 23:18:33,886 - train_x - INFO - Ep 18 - Loss: 1.091 - Val Acc: 0.585 (Best: 0.585)
+2026-01-24 23:19:12,264 - train_x - INFO - Ep 19 - Loss: 1.073 - Val Acc: 0.592 (Best: 0.592)
+2026-01-24 23:19:50,478 - train_x - INFO - Ep 20 - Loss: 1.058 - Val Acc: 0.582 (Best: 0.592)
+2026-01-24 23:20:28,797 - train_x - INFO - Ep 21 - Loss: 1.053 - Val Acc: 0.598 (Best: 0.598)
+2026-01-24 23:21:07,147 - train_x - INFO - Ep 22 - Loss: 1.047 - Val Acc: 0.604 (Best: 0.604)
+2026-01-24 23:21:45,438 - train_x - INFO - Ep 23 - Loss: 1.020 - Val Acc: 0.600 (Best: 0.604)
+2026-01-24 23:22:23,661 - train_x - INFO - Ep 24 - Loss: 1.019 - Val Acc: 0.600 (Best: 0.604)
+2026-01-24 23:23:01,900 - train_x - INFO - Ep 25 - Loss: 1.020 - Val Acc: 0.598 (Best: 0.604)
+2026-01-24 23:23:01,904 - train_x - INFO - shallow Finished. Best Acc: 0.6036
+2026-01-24 23:23:04,042 - train_x - INFO - Training Complete.
+2026-01-24 23:28:38,485 - train_x - INFO - Using device: mps
+2026-01-24 23:28:39,872 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 23:30:05,238 - train_x - INFO - Using device: mps
+2026-01-24 23:30:21,886 - train_x - INFO - Using device: mps
+2026-01-24 23:30:24,736 - train_x - INFO - --- Training ROCKET (MiniRocket-Like) ---
+2026-01-24 23:31:38,627 - train_x - INFO - ROCKET Validation Acc: 0.3857
+2026-01-24 23:31:38,628 - train_x - INFO - --- Training eegnet ---

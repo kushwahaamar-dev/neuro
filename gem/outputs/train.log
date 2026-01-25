@@ -1,0 +1,262 @@
+2026-01-23 23:09:49,726 - train - INFO - Using device: mps
+2026-01-23 23:09:49,726 - train - INFO - Preparing data...
+2026-01-23 23:10:08,170 - train - INFO - Using device: mps
+2026-01-23 23:10:08,170 - train - INFO - Preparing data...
+2026-01-23 23:10:09,507 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-23 23:10:09,507 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-23 23:10:09,507 - train - INFO - --- Training eegnet ---
+2026-01-23 23:10:09,548 - train - INFO - Parameters: 6996
+2026-01-23 23:10:28,831 - train - INFO - Using device: mps
+2026-01-23 23:10:28,831 - train - INFO - Preparing data...
+2026-01-23 23:10:29,905 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-23 23:10:29,905 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-23 23:10:29,905 - train - INFO - --- Training eegnet ---
+2026-01-23 23:10:29,914 - train - INFO - Parameters: 6996
+2026-01-23 23:10:43,102 - train - INFO - Epoch 1/1 - T.Loss: 1.3358 T.Acc: 0.3771 - V.Loss: 1.2552 V.Acc: 0.4679
+2026-01-23 23:10:43,107 - train - INFO - New best model saved! (0.4679)
+2026-01-23 23:10:43,107 - train - INFO - Best Validation Accuracy for eegnet: 0.4679
+2026-01-23 23:10:43,107 - train - INFO - --- Training conformer ---
+2026-01-23 23:10:58,195 - train - INFO - Using device: mps
+2026-01-23 23:10:58,195 - train - INFO - Preparing data...
+2026-01-23 23:10:59,236 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-23 23:10:59,236 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-23 23:10:59,237 - train - INFO - --- Training eegnet ---
+2026-01-23 23:10:59,247 - train - INFO - Parameters: 6996
+2026-01-23 23:11:07,544 - train - INFO - Epoch 1/1 - T.Loss: 1.3358 T.Acc: 0.3770 - V.Loss: 1.2553 V.Acc: 0.4667
+2026-01-23 23:11:07,549 - train - INFO - New best model saved! (0.4667)
+2026-01-23 23:11:07,549 - train - INFO - Best Validation Accuracy for eegnet: 0.4667
+2026-01-23 23:11:07,549 - train - INFO - --- Training conformer ---
+2026-01-23 23:11:07,563 - train - INFO - Parameters: 219044
+2026-01-23 23:11:43,982 - train - INFO - Epoch 1/1 - T.Loss: 1.3959 T.Acc: 0.2710 - V.Loss: 1.3891 V.Acc: 0.2833
+2026-01-23 23:11:43,996 - train - INFO - New best model saved! (0.2833)
+2026-01-23 23:11:43,997 - train - INFO - Best Validation Accuracy for conformer: 0.2833
+2026-01-23 23:18:59,213 - train - INFO - Using device: mps
+2026-01-23 23:18:59,213 - train - INFO - Preparing data...
+2026-01-23 23:19:00,242 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-23 23:19:00,242 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-23 23:19:00,242 - train - INFO - --- Training eegnet ---
+2026-01-23 23:19:00,252 - train - INFO - Parameters: 6996
+2026-01-23 23:19:11,545 - train - INFO - Using device: mps
+2026-01-23 23:19:11,545 - train - INFO - Preparing data...
+2026-01-23 23:19:12,574 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-23 23:19:12,574 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-23 23:19:12,574 - train - INFO - --- Training eegnet ---
+2026-01-23 23:19:12,583 - train - INFO - Parameters: 6996
+2026-01-23 23:19:21,100 - train - INFO - Epoch 1/1 - T.Loss: 1.3565 T.Acc: 0.3271 - V.Loss: 1.2729 V.Acc: 0.4571
+2026-01-23 23:19:21,106 - train - INFO - New best model saved! (0.4571)
+2026-01-23 23:19:21,106 - train - INFO - Best Validation Accuracy for eegnet: 0.4571
+2026-01-23 23:19:21,106 - train - INFO - --- Training conformer ---
+2026-01-23 23:19:21,121 - train - INFO - Parameters: 219044
+2026-01-23 23:19:52,609 - train - INFO - Epoch 1/1 - T.Loss: 1.4014 T.Acc: 0.2530 - V.Loss: 1.3827 V.Acc: 0.2702
+2026-01-23 23:19:52,624 - train - INFO - New best model saved! (0.2702)
+2026-01-23 23:19:52,624 - train - INFO - Best Validation Accuracy for conformer: 0.2702
+2026-01-23 23:19:52,624 - train - INFO - --- Training atcnet ---
+2026-01-23 23:19:52,633 - train - INFO - Parameters: 67620
+2026-01-23 23:20:03,321 - train - INFO - Epoch 1/1 - T.Loss: 1.4030 T.Acc: 0.2785 - V.Loss: 1.3499 V.Acc: 0.3512
+2026-01-23 23:20:03,337 - train - INFO - New best model saved! (0.3512)
+2026-01-23 23:20:03,337 - train - INFO - Best Validation Accuracy for atcnet: 0.3512
+2026-01-23 23:20:03,337 - train - INFO - --- Training shallow ---
+2026-01-23 23:20:03,339 - train - INFO - Parameters: 109564
+2026-01-23 23:20:30,029 - train - INFO - Epoch 1/1 - T.Loss: 1.6658 T.Acc: 0.2453 - V.Loss: 1.5060 V.Acc: 0.2881
+2026-01-23 23:20:30,032 - train - INFO - New best model saved! (0.2881)
+2026-01-23 23:20:30,032 - train - INFO - Best Validation Accuracy for shallow: 0.2881
+2026-01-24 20:10:00,662 - train - INFO - Using device: mps
+2026-01-24 20:10:00,662 - train - INFO - Preparing data...
+2026-01-24 20:10:01,935 - train - INFO - Train subjects: 76, Val subjects: 10
+2026-01-24 20:10:01,935 - train - INFO - Train samples: 6499, Val samples: 840
+2026-01-24 20:10:01,935 - train - INFO - --- Training eegnet ---
+2026-01-24 20:10:01,945 - train - INFO - Parameters: 6996
+2026-01-24 20:10:10,408 - train - INFO - Epoch 1/100 - T.Loss: 1.3565 T.Acc: 0.3273 - V.Loss: 1.2730 V.Acc: 0.4571
+2026-01-24 20:10:10,413 - train - INFO - New best model saved! (0.4571)
+2026-01-24 20:10:18,400 - train - INFO - Epoch 2/100 - T.Loss: 1.2931 T.Acc: 0.3605 - V.Loss: 1.2361 V.Acc: 0.4857
+2026-01-24 20:10:18,403 - train - INFO - New best model saved! (0.4857)
+2026-01-24 20:10:26,650 - train - INFO - Epoch 3/100 - T.Loss: 1.2665 T.Acc: 0.3945 - V.Loss: 1.2137 V.Acc: 0.5214
+2026-01-24 20:10:26,654 - train - INFO - New best model saved! (0.5214)
+2026-01-24 20:10:34,729 - train - INFO - Epoch 4/100 - T.Loss: 1.2638 T.Acc: 0.3847 - V.Loss: 1.2023 V.Acc: 0.5167
+2026-01-24 20:10:43,453 - train - INFO - Epoch 5/100 - T.Loss: 1.2481 T.Acc: 0.3938 - V.Loss: 1.1866 V.Acc: 0.5369
+2026-01-24 20:10:43,475 - train - INFO - New best model saved! (0.5369)
+2026-01-24 20:10:54,940 - train - INFO - Epoch 6/100 - T.Loss: 1.2183 T.Acc: 0.4194 - V.Loss: 1.1935 V.Acc: 0.5333
+2026-01-24 20:11:06,068 - train - INFO - Epoch 7/100 - T.Loss: 1.2317 T.Acc: 0.4142 - V.Loss: 1.1901 V.Acc: 0.5429
+2026-01-24 20:11:06,085 - train - INFO - New best model saved! (0.5429)
+2026-01-24 20:11:17,509 - train - INFO - Epoch 8/100 - T.Loss: 1.2316 T.Acc: 0.4344 - V.Loss: 1.1984 V.Acc: 0.5202
+2026-01-24 20:11:28,864 - train - INFO - Epoch 9/100 - T.Loss: 1.2327 T.Acc: 0.4154 - V.Loss: 1.1753 V.Acc: 0.5464
+2026-01-24 20:11:28,868 - train - INFO - New best model saved! (0.5464)
+2026-01-24 20:11:40,108 - train - INFO - Epoch 10/100 - T.Loss: 1.1984 T.Acc: 0.4381 - V.Loss: 1.1573 V.Acc: 0.5679
+2026-01-24 20:11:40,130 - train - INFO - New best model saved! (0.5679)
+2026-01-24 20:11:50,860 - train - INFO - Epoch 11/100 - T.Loss: 1.2060 T.Acc: 0.4262 - V.Loss: 1.1503 V.Acc: 0.5798
+2026-01-24 20:11:50,864 - train - INFO - New best model saved! (0.5798)
+2026-01-24 20:12:02,245 - train - INFO - Epoch 12/100 - T.Loss: 1.1922 T.Acc: 0.4316 - V.Loss: 1.1552 V.Acc: 0.5679
+2026-01-24 20:12:13,587 - train - INFO - Epoch 13/100 - T.Loss: 1.1958 T.Acc: 0.4436 - V.Loss: 1.1851 V.Acc: 0.5369
+2026-01-24 20:12:24,843 - train - INFO - Epoch 14/100 - T.Loss: 1.2102 T.Acc: 0.4565 - V.Loss: 1.1506 V.Acc: 0.5774
+2026-01-24 20:12:36,076 - train - INFO - Epoch 15/100 - T.Loss: 1.2096 T.Acc: 0.4216 - V.Loss: 1.1715 V.Acc: 0.5464
+2026-01-24 20:12:47,485 - train - INFO - Epoch 16/100 - T.Loss: 1.1949 T.Acc: 0.4488 - V.Loss: 1.1547 V.Acc: 0.5643
+2026-01-24 20:12:58,813 - train - INFO - Epoch 17/100 - T.Loss: 1.1980 T.Acc: 0.4245 - V.Loss: 1.1504 V.Acc: 0.5464
+2026-01-24 20:13:10,314 - train - INFO - Epoch 18/100 - T.Loss: 1.1934 T.Acc: 0.4301 - V.Loss: 1.1572 V.Acc: 0.5714
+2026-01-24 20:13:21,652 - train - INFO - Epoch 19/100 - T.Loss: 1.1938 T.Acc: 0.4538 - V.Loss: 1.1566 V.Acc: 0.5667
+2026-01-24 20:13:33,114 - train - INFO - Epoch 20/100 - T.Loss: 1.1871 T.Acc: 0.4525 - V.Loss: 1.1313 V.Acc: 0.5857
+2026-01-24 20:13:33,123 - train - INFO - New best model saved! (0.5857)
+2026-01-24 20:13:44,532 - train - INFO - Epoch 21/100 - T.Loss: 1.1842 T.Acc: 0.4673 - V.Loss: 1.1344 V.Acc: 0.5774
+2026-01-24 20:13:55,911 - train - INFO - Epoch 22/100 - T.Loss: 1.1703 T.Acc: 0.4519 - V.Loss: 1.1338 V.Acc: 0.5833
+2026-01-24 20:14:07,170 - train - INFO - Epoch 23/100 - T.Loss: 1.1745 T.Acc: 0.4556 - V.Loss: 1.1316 V.Acc: 0.5810
+2026-01-24 20:14:18,555 - train - INFO - Epoch 24/100 - T.Loss: 1.1776 T.Acc: 0.4418 - V.Loss: 1.1262 V.Acc: 0.5857
+2026-01-24 20:14:29,840 - train - INFO - Epoch 25/100 - T.Loss: 1.1683 T.Acc: 0.4551 - V.Loss: 1.1299 V.Acc: 0.5798
+2026-01-24 20:14:41,189 - train - INFO - Epoch 26/100 - T.Loss: 1.1893 T.Acc: 0.4498 - V.Loss: 1.1538 V.Acc: 0.5690
+2026-01-24 20:14:52,469 - train - INFO - Epoch 27/100 - T.Loss: 1.2027 T.Acc: 0.4348 - V.Loss: 1.1445 V.Acc: 0.5750
+2026-01-24 20:15:03,875 - train - INFO - Epoch 28/100 - T.Loss: 1.1911 T.Acc: 0.4453 - V.Loss: 1.1395 V.Acc: 0.5810
+2026-01-24 20:15:15,240 - train - INFO - Epoch 29/100 - T.Loss: 1.1959 T.Acc: 0.4431 - V.Loss: 1.1449 V.Acc: 0.5679
+2026-01-24 20:15:26,549 - train - INFO - Epoch 30/100 - T.Loss: 1.1862 T.Acc: 0.4384 - V.Loss: 1.1399 V.Acc: 0.5940
+2026-01-24 20:15:26,554 - train - INFO - New best model saved! (0.5940)
+2026-01-24 20:15:37,862 - train - INFO - Epoch 31/100 - T.Loss: 1.1748 T.Acc: 0.4535 - V.Loss: 1.1399 V.Acc: 0.5786
+2026-01-24 20:15:49,165 - train - INFO - Epoch 32/100 - T.Loss: 1.1793 T.Acc: 0.4448 - V.Loss: 1.1479 V.Acc: 0.5845
+2026-01-24 20:16:00,482 - train - INFO - Epoch 33/100 - T.Loss: 1.1826 T.Acc: 0.4491 - V.Loss: 1.1251 V.Acc: 0.5833
+2026-01-24 20:16:11,813 - train - INFO - Epoch 34/100 - T.Loss: 1.1783 T.Acc: 0.4479 - V.Loss: 1.1260 V.Acc: 0.5881
+2026-01-24 20:16:23,051 - train - INFO - Epoch 35/100 - T.Loss: 1.1731 T.Acc: 0.4488 - V.Loss: 1.1241 V.Acc: 0.5821
+2026-01-24 20:16:34,318 - train - INFO - Epoch 36/100 - T.Loss: 1.1806 T.Acc: 0.4233 - V.Loss: 1.1132 V.Acc: 0.5881
+2026-01-24 20:16:45,517 - train - INFO - Epoch 37/100 - T.Loss: 1.1711 T.Acc: 0.4341 - V.Loss: 1.1176 V.Acc: 0.5940
+2026-01-24 20:16:56,848 - train - INFO - Epoch 38/100 - T.Loss: 1.1671 T.Acc: 0.4704 - V.Loss: 1.1143 V.Acc: 0.5869
+2026-01-24 20:17:08,166 - train - INFO - Epoch 39/100 - T.Loss: 1.1657 T.Acc: 0.4702 - V.Loss: 1.1154 V.Acc: 0.5905
+2026-01-24 20:17:19,463 - train - INFO - Epoch 40/100 - T.Loss: 1.1647 T.Acc: 0.4630 - V.Loss: 1.1077 V.Acc: 0.5917
+2026-01-24 20:17:30,747 - train - INFO - Epoch 41/100 - T.Loss: 1.1564 T.Acc: 0.4752 - V.Loss: 1.1161 V.Acc: 0.5952
+2026-01-24 20:17:30,752 - train - INFO - New best model saved! (0.5952)
+2026-01-24 20:17:42,054 - train - INFO - Epoch 42/100 - T.Loss: 1.1465 T.Acc: 0.4676 - V.Loss: 1.1130 V.Acc: 0.5905
+2026-01-24 20:17:53,396 - train - INFO - Epoch 43/100 - T.Loss: 1.1567 T.Acc: 0.4804 - V.Loss: 1.1108 V.Acc: 0.5917
+2026-01-24 20:18:04,664 - train - INFO - Epoch 44/100 - T.Loss: 1.1511 T.Acc: 0.4779 - V.Loss: 1.1065 V.Acc: 0.5917
+2026-01-24 20:18:15,986 - train - INFO - Epoch 45/100 - T.Loss: 1.1584 T.Acc: 0.4630 - V.Loss: 1.1207 V.Acc: 0.6000
+2026-01-24 20:18:15,991 - train - INFO - New best model saved! (0.6000)
+2026-01-24 20:18:27,340 - train - INFO - Epoch 46/100 - T.Loss: 1.1486 T.Acc: 0.4722 - V.Loss: 1.1055 V.Acc: 0.6000
+2026-01-24 20:18:38,669 - train - INFO - Epoch 47/100 - T.Loss: 1.1435 T.Acc: 0.4671 - V.Loss: 1.1105 V.Acc: 0.5905
+2026-01-24 20:18:49,955 - train - INFO - Epoch 48/100 - T.Loss: 1.1442 T.Acc: 0.4618 - V.Loss: 1.1213 V.Acc: 0.6000
+2026-01-24 20:19:01,235 - train - INFO - Epoch 49/100 - T.Loss: 1.1505 T.Acc: 0.4436 - V.Loss: 1.1049 V.Acc: 0.6000
+2026-01-24 20:19:12,585 - train - INFO - Epoch 50/100 - T.Loss: 1.1598 T.Acc: 0.4642 - V.Loss: 1.1081 V.Acc: 0.6012
+2026-01-24 20:19:12,603 - train - INFO - New best model saved! (0.6012)
+2026-01-24 20:19:23,942 - train - INFO - Epoch 51/100 - T.Loss: 1.1748 T.Acc: 0.4631 - V.Loss: 1.1361 V.Acc: 0.5869
+2026-01-24 20:19:35,193 - train - INFO - Epoch 52/100 - T.Loss: 1.1647 T.Acc: 0.4638 - V.Loss: 1.1221 V.Acc: 0.5798
+2026-01-24 20:19:46,581 - train - INFO - Epoch 53/100 - T.Loss: 1.1617 T.Acc: 0.4428 - V.Loss: 1.1130 V.Acc: 0.5857
+2026-01-24 20:19:57,941 - train - INFO - Epoch 54/100 - T.Loss: 1.1704 T.Acc: 0.4585 - V.Loss: 1.1144 V.Acc: 0.5821
+2026-01-24 20:20:09,204 - train - INFO - Epoch 55/100 - T.Loss: 1.1649 T.Acc: 0.4659 - V.Loss: 1.1119 V.Acc: 0.6060
+2026-01-24 20:20:09,208 - train - INFO - New best model saved! (0.6060)
+2026-01-24 20:20:20,624 - train - INFO - Epoch 56/100 - T.Loss: 1.1811 T.Acc: 0.4598 - V.Loss: 1.1102 V.Acc: 0.5988
+2026-01-24 20:20:31,936 - train - INFO - Epoch 57/100 - T.Loss: 1.1717 T.Acc: 0.4439 - V.Loss: 1.1092 V.Acc: 0.6012
+2026-01-24 20:20:43,246 - train - INFO - Epoch 58/100 - T.Loss: 1.1789 T.Acc: 0.4530 - V.Loss: 1.1104 V.Acc: 0.5988
+2026-01-24 20:20:54,517 - train - INFO - Epoch 59/100 - T.Loss: 1.1641 T.Acc: 0.4739 - V.Loss: 1.1127 V.Acc: 0.5869
+2026-01-24 20:21:05,875 - train - INFO - Epoch 60/100 - T.Loss: 1.1621 T.Acc: 0.4595 - V.Loss: 1.1146 V.Acc: 0.6024
+2026-01-24 20:21:17,158 - train - INFO - Epoch 61/100 - T.Loss: 1.1573 T.Acc: 0.4575 - V.Loss: 1.1187 V.Acc: 0.5881
+2026-01-24 20:21:28,411 - train - INFO - Epoch 62/100 - T.Loss: 1.1614 T.Acc: 0.4427 - V.Loss: 1.1083 V.Acc: 0.6012
+2026-01-24 20:21:39,794 - train - INFO - Epoch 63/100 - T.Loss: 1.1651 T.Acc: 0.4527 - V.Loss: 1.1081 V.Acc: 0.5881
+2026-01-24 20:21:51,088 - train - INFO - Epoch 64/100 - T.Loss: 1.1619 T.Acc: 0.4515 - V.Loss: 1.1101 V.Acc: 0.6071
+2026-01-24 20:21:51,092 - train - INFO - New best model saved! (0.6071)
+2026-01-24 20:22:02,349 - train - INFO - Epoch 65/100 - T.Loss: 1.1451 T.Acc: 0.4513 - V.Loss: 1.1037 V.Acc: 0.6060
+2026-01-24 20:22:13,612 - train - INFO - Epoch 66/100 - T.Loss: 1.1656 T.Acc: 0.4596 - V.Loss: 1.1093 V.Acc: 0.6060
+2026-01-24 20:22:24,865 - train - INFO - Epoch 67/100 - T.Loss: 1.1592 T.Acc: 0.4644 - V.Loss: 1.1006 V.Acc: 0.6048
+2026-01-24 20:22:36,172 - train - INFO - Epoch 68/100 - T.Loss: 1.1596 T.Acc: 0.4687 - V.Loss: 1.1087 V.Acc: 0.5798
+2026-01-24 20:22:47,621 - train - INFO - Epoch 69/100 - T.Loss: 1.1562 T.Acc: 0.4570 - V.Loss: 1.1073 V.Acc: 0.5940
+2026-01-24 20:22:58,871 - train - INFO - Epoch 70/100 - T.Loss: 1.1520 T.Acc: 0.4698 - V.Loss: 1.1006 V.Acc: 0.6095
+2026-01-24 20:22:58,876 - train - INFO - New best model saved! (0.6095)
+2026-01-24 20:23:10,275 - train - INFO - Epoch 71/100 - T.Loss: 1.1567 T.Acc: 0.4584 - V.Loss: 1.0965 V.Acc: 0.5893
+2026-01-24 20:23:21,641 - train - INFO - Epoch 72/100 - T.Loss: 1.1489 T.Acc: 0.4721 - V.Loss: 1.1100 V.Acc: 0.5893
+2026-01-24 20:23:32,886 - train - INFO - Epoch 73/100 - T.Loss: 1.1528 T.Acc: 0.4382 - V.Loss: 1.1007 V.Acc: 0.5917
+2026-01-24 20:23:44,146 - train - INFO - Epoch 74/100 - T.Loss: 1.1354 T.Acc: 0.4796 - V.Loss: 1.0981 V.Acc: 0.5976
+2026-01-24 20:23:55,468 - train - INFO - Epoch 75/100 - T.Loss: 1.1583 T.Acc: 0.4824 - V.Loss: 1.0985 V.Acc: 0.6095
+2026-01-24 20:24:06,790 - train - INFO - Epoch 76/100 - T.Loss: 1.1416 T.Acc: 0.4624 - V.Loss: 1.0941 V.Acc: 0.6000
+2026-01-24 20:24:18,039 - train - INFO - Epoch 77/100 - T.Loss: 1.1358 T.Acc: 0.4947 - V.Loss: 1.0927 V.Acc: 0.6071
+2026-01-24 20:24:29,350 - train - INFO - Epoch 78/100 - T.Loss: 1.1385 T.Acc: 0.4667 - V.Loss: 1.0995 V.Acc: 0.6000
+2026-01-24 20:24:40,524 - train - INFO - Epoch 79/100 - T.Loss: 1.1433 T.Acc: 0.4802 - V.Loss: 1.1178 V.Acc: 0.5952
+2026-01-24 20:24:51,779 - train - INFO - Epoch 80/100 - T.Loss: 1.1393 T.Acc: 0.4530 - V.Loss: 1.0950 V.Acc: 0.6179
+2026-01-24 20:24:51,784 - train - INFO - New best model saved! (0.6179)
+2026-01-24 20:25:03,026 - train - INFO - Epoch 81/100 - T.Loss: 1.1345 T.Acc: 0.4513 - V.Loss: 1.0916 V.Acc: 0.6083
+2026-01-24 20:25:14,192 - train - INFO - Epoch 82/100 - T.Loss: 1.1386 T.Acc: 0.4784 - V.Loss: 1.0966 V.Acc: 0.5940
+2026-01-24 20:25:25,267 - train - INFO - Epoch 83/100 - T.Loss: 1.1559 T.Acc: 0.4659 - V.Loss: 1.0941 V.Acc: 0.6167
+2026-01-24 20:25:36,485 - train - INFO - Epoch 84/100 - T.Loss: 1.1381 T.Acc: 0.4967 - V.Loss: 1.1030 V.Acc: 0.6024
+2026-01-24 20:25:47,723 - train - INFO - Epoch 85/100 - T.Loss: 1.1348 T.Acc: 0.4678 - V.Loss: 1.0895 V.Acc: 0.6107
+2026-01-24 20:25:58,932 - train - INFO - Epoch 86/100 - T.Loss: 1.1241 T.Acc: 0.4742 - V.Loss: 1.0900 V.Acc: 0.6071
+2026-01-24 20:26:10,226 - train - INFO - Epoch 87/100 - T.Loss: 1.1324 T.Acc: 0.4742 - V.Loss: 1.0951 V.Acc: 0.6036
+2026-01-24 20:26:21,420 - train - INFO - Epoch 88/100 - T.Loss: 1.1268 T.Acc: 0.4636 - V.Loss: 1.0881 V.Acc: 0.6214
+2026-01-24 20:26:21,425 - train - INFO - New best model saved! (0.6214)
+2026-01-24 20:26:32,720 - train - INFO - Epoch 89/100 - T.Loss: 1.1354 T.Acc: 0.4807 - V.Loss: 1.0938 V.Acc: 0.6071
+2026-01-24 20:26:43,928 - train - INFO - Epoch 90/100 - T.Loss: 1.1329 T.Acc: 0.4598 - V.Loss: 1.0873 V.Acc: 0.6167
+2026-01-24 20:26:55,127 - train - INFO - Epoch 91/100 - T.Loss: 1.1301 T.Acc: 0.4550 - V.Loss: 1.0847 V.Acc: 0.6167
+2026-01-24 20:27:06,263 - train - INFO - Epoch 92/100 - T.Loss: 1.1106 T.Acc: 0.4755 - V.Loss: 1.0907 V.Acc: 0.6036
+2026-01-24 20:27:17,465 - train - INFO - Epoch 93/100 - T.Loss: 1.1183 T.Acc: 0.4970 - V.Loss: 1.0874 V.Acc: 0.6083
+2026-01-24 20:27:28,638 - train - INFO - Epoch 94/100 - T.Loss: 1.1221 T.Acc: 0.4745 - V.Loss: 1.0895 V.Acc: 0.6167
+2026-01-24 20:27:39,860 - train - INFO - Epoch 95/100 - T.Loss: 1.1433 T.Acc: 0.4642 - V.Loss: 1.0870 V.Acc: 0.6095
+2026-01-24 20:27:51,166 - train - INFO - Epoch 96/100 - T.Loss: 1.1241 T.Acc: 0.4844 - V.Loss: 1.0951 V.Acc: 0.6024
+2026-01-24 20:28:02,189 - train - INFO - Epoch 97/100 - T.Loss: 1.1304 T.Acc: 0.4582 - V.Loss: 1.0972 V.Acc: 0.6071
+2026-01-24 20:28:13,394 - train - INFO - Epoch 98/100 - T.Loss: 1.1284 T.Acc: 0.4513 - V.Loss: 1.0851 V.Acc: 0.6190
+2026-01-24 20:28:24,687 - train - INFO - Epoch 99/100 - T.Loss: 1.1345 T.Acc: 0.4822 - V.Loss: 1.0881 V.Acc: 0.6060
+2026-01-24 20:28:35,752 - train - INFO - Epoch 100/100 - T.Loss: 1.1176 T.Acc: 0.4642 - V.Loss: 1.0866 V.Acc: 0.6024
+2026-01-24 20:28:35,753 - train - INFO - Best Validation Accuracy for eegnet: 0.6214
+2026-01-24 20:28:35,753 - train - INFO - --- Training conformer ---
+2026-01-24 20:28:35,770 - train - INFO - Parameters: 219044
+2026-01-24 20:29:21,535 - train - INFO - Epoch 1/100 - T.Loss: 1.3984 T.Acc: 0.2474 - V.Loss: 1.3784 V.Acc: 0.3012
+2026-01-24 20:29:21,557 - train - INFO - New best model saved! (0.3012)
+2026-01-24 20:30:07,434 - train - INFO - Epoch 2/100 - T.Loss: 1.3791 T.Acc: 0.2848 - V.Loss: 1.3771 V.Acc: 0.3119
+2026-01-24 20:30:07,451 - train - INFO - New best model saved! (0.3119)
+2026-01-24 20:30:53,342 - train - INFO - Epoch 3/100 - T.Loss: 1.3559 T.Acc: 0.3133 - V.Loss: 1.3379 V.Acc: 0.3667
+2026-01-24 20:30:53,361 - train - INFO - New best model saved! (0.3667)
+2026-01-24 20:31:39,191 - train - INFO - Epoch 4/100 - T.Loss: 1.3551 T.Acc: 0.3105 - V.Loss: 1.3506 V.Acc: 0.3476
+2026-01-24 20:32:24,923 - train - INFO - Epoch 5/100 - T.Loss: 1.3247 T.Acc: 0.3474 - V.Loss: 1.3376 V.Acc: 0.3929
+2026-01-24 20:32:24,943 - train - INFO - New best model saved! (0.3929)
+2026-01-24 20:33:10,528 - train - INFO - Epoch 6/100 - T.Loss: 1.2909 T.Acc: 0.3527 - V.Loss: 1.3483 V.Acc: 0.3869
+2026-01-24 20:33:56,260 - train - INFO - Epoch 7/100 - T.Loss: 1.3237 T.Acc: 0.3376 - V.Loss: 1.3495 V.Acc: 0.3583
+2026-01-24 20:34:42,051 - train - INFO - Epoch 8/100 - T.Loss: 1.3131 T.Acc: 0.3462 - V.Loss: 1.3448 V.Acc: 0.3869
+2026-01-24 20:35:27,923 - train - INFO - Epoch 9/100 - T.Loss: 1.2850 T.Acc: 0.3588 - V.Loss: 1.3534 V.Acc: 0.3940
+2026-01-24 20:35:27,941 - train - INFO - New best model saved! (0.3940)
+2026-01-24 20:36:13,816 - train - INFO - Epoch 10/100 - T.Loss: 1.2655 T.Acc: 0.3634 - V.Loss: 1.3377 V.Acc: 0.4083
+2026-01-24 20:36:13,833 - train - INFO - New best model saved! (0.4083)
+2026-01-24 20:37:00,089 - train - INFO - Epoch 11/100 - T.Loss: 1.2463 T.Acc: 0.4081 - V.Loss: 1.3737 V.Acc: 0.4048
+2026-01-24 20:37:47,938 - train - INFO - Epoch 12/100 - T.Loss: 1.2380 T.Acc: 0.3844 - V.Loss: 1.3612 V.Acc: 0.4119
+2026-01-24 20:37:47,958 - train - INFO - New best model saved! (0.4119)
+2026-01-24 20:38:36,275 - train - INFO - Epoch 13/100 - T.Loss: 1.2498 T.Acc: 0.4007 - V.Loss: 1.3526 V.Acc: 0.4012
+2026-01-24 20:39:24,545 - train - INFO - Epoch 14/100 - T.Loss: 1.2645 T.Acc: 0.3848 - V.Loss: 1.3810 V.Acc: 0.3786
+2026-01-24 20:40:12,602 - train - INFO - Epoch 15/100 - T.Loss: 1.2582 T.Acc: 0.3770 - V.Loss: 1.3593 V.Acc: 0.4000
+2026-01-24 20:40:52,165 - train - INFO - Epoch 16/100 - T.Loss: 1.2464 T.Acc: 0.4099 - V.Loss: 1.3612 V.Acc: 0.4167
+2026-01-24 20:40:52,182 - train - INFO - New best model saved! (0.4167)
+2026-01-24 20:41:35,545 - train - INFO - Epoch 17/100 - T.Loss: 1.2392 T.Acc: 0.3954 - V.Loss: 1.3661 V.Acc: 0.4107
+2026-01-24 20:42:49,384 - train - INFO - Epoch 18/100 - T.Loss: 1.2294 T.Acc: 0.3987 - V.Loss: 1.3130 V.Acc: 0.4381
+2026-01-24 20:42:49,424 - train - INFO - New best model saved! (0.4381)
+2026-01-24 20:44:02,921 - train - INFO - Epoch 19/100 - T.Loss: 1.2196 T.Acc: 0.4151 - V.Loss: 1.3581 V.Acc: 0.4274
+2026-01-24 20:45:16,714 - train - INFO - Epoch 20/100 - T.Loss: 1.2004 T.Acc: 0.4221 - V.Loss: 1.3485 V.Acc: 0.4179
+2026-01-24 20:46:17,528 - train - INFO - Epoch 21/100 - T.Loss: 1.1738 T.Acc: 0.4415 - V.Loss: 1.3538 V.Acc: 0.4560
+2026-01-24 20:46:17,544 - train - INFO - New best model saved! (0.4560)
+2026-01-24 20:46:50,717 - train - INFO - Epoch 22/100 - T.Loss: 1.1768 T.Acc: 0.4198 - V.Loss: 1.3650 V.Acc: 0.4393
+2026-01-24 20:47:23,823 - train - INFO - Epoch 23/100 - T.Loss: 1.1621 T.Acc: 0.4470 - V.Loss: 1.3428 V.Acc: 0.4452
+2026-01-24 20:47:56,080 - train - INFO - Epoch 24/100 - T.Loss: 1.1527 T.Acc: 0.4595 - V.Loss: 1.3509 V.Acc: 0.4583
+2026-01-24 20:47:56,096 - train - INFO - New best model saved! (0.4583)
+2026-01-24 20:48:28,180 - train - INFO - Epoch 25/100 - T.Loss: 1.1430 T.Acc: 0.4505 - V.Loss: 1.3538 V.Acc: 0.4512
+2026-01-24 20:49:00,213 - train - INFO - Epoch 26/100 - T.Loss: 1.2107 T.Acc: 0.4282 - V.Loss: 1.3655 V.Acc: 0.4440
+2026-01-24 20:49:32,220 - train - INFO - Epoch 27/100 - T.Loss: 1.2135 T.Acc: 0.4225 - V.Loss: 1.4233 V.Acc: 0.4143
+2026-01-24 20:50:04,250 - train - INFO - Epoch 28/100 - T.Loss: 1.1910 T.Acc: 0.4228 - V.Loss: 1.3868 V.Acc: 0.4321
+2026-01-24 20:50:36,249 - train - INFO - Epoch 29/100 - T.Loss: 1.1854 T.Acc: 0.4296 - V.Loss: 1.3435 V.Acc: 0.4202
+2026-01-24 20:51:08,279 - train - INFO - Epoch 30/100 - T.Loss: 1.1937 T.Acc: 0.4305 - V.Loss: 1.3591 V.Acc: 0.4250
+2026-01-24 20:51:40,308 - train - INFO - Epoch 31/100 - T.Loss: 1.1677 T.Acc: 0.4447 - V.Loss: 1.4375 V.Acc: 0.4369
+2026-01-24 20:52:12,327 - train - INFO - Epoch 32/100 - T.Loss: 1.1728 T.Acc: 0.4350 - V.Loss: 1.3339 V.Acc: 0.4345
+2026-01-24 20:52:44,353 - train - INFO - Epoch 33/100 - T.Loss: 1.1599 T.Acc: 0.4510 - V.Loss: 1.4534 V.Acc: 0.4083
+2026-01-24 20:53:16,387 - train - INFO - Epoch 34/100 - T.Loss: 1.1490 T.Acc: 0.4419 - V.Loss: 1.3690 V.Acc: 0.4381
+2026-01-24 20:53:48,399 - train - INFO - Epoch 35/100 - T.Loss: 1.1483 T.Acc: 0.4431 - V.Loss: 1.4056 V.Acc: 0.4321
+2026-01-24 20:54:20,438 - train - INFO - Epoch 36/100 - T.Loss: 1.1215 T.Acc: 0.4461 - V.Loss: 1.3876 V.Acc: 0.4381
+2026-01-24 20:54:52,432 - train - INFO - Epoch 37/100 - T.Loss: 1.1341 T.Acc: 0.4579 - V.Loss: 1.3594 V.Acc: 0.4226
+2026-01-24 20:55:24,451 - train - INFO - Epoch 38/100 - T.Loss: 1.1132 T.Acc: 0.4675 - V.Loss: 1.3368 V.Acc: 0.4452
+2026-01-24 20:55:56,468 - train - INFO - Epoch 39/100 - T.Loss: 1.1052 T.Acc: 0.4548 - V.Loss: 1.3941 V.Acc: 0.4298
+2026-01-24 20:56:28,873 - train - INFO - Epoch 40/100 - T.Loss: 1.1287 T.Acc: 0.4593 - V.Loss: 1.3519 V.Acc: 0.4488
+2026-01-24 20:57:00,694 - train - INFO - Epoch 41/100 - T.Loss: 1.0793 T.Acc: 0.4961 - V.Loss: 1.3959 V.Acc: 0.4333
+2026-01-24 20:57:32,558 - train - INFO - Epoch 42/100 - T.Loss: 1.0603 T.Acc: 0.5059 - V.Loss: 1.4202 V.Acc: 0.4655
+2026-01-24 20:57:32,573 - train - INFO - New best model saved! (0.4655)
+2026-01-24 20:58:04,625 - train - INFO - Epoch 43/100 - T.Loss: 1.0553 T.Acc: 0.4984 - V.Loss: 1.4107 V.Acc: 0.4298
+2026-01-24 20:58:36,511 - train - INFO - Epoch 44/100 - T.Loss: 1.0429 T.Acc: 0.4565 - V.Loss: 1.4157 V.Acc: 0.4429
+2026-01-24 20:59:08,603 - train - INFO - Epoch 45/100 - T.Loss: 1.0693 T.Acc: 0.4915 - V.Loss: 1.4115 V.Acc: 0.4560
+2026-01-24 20:59:40,111 - train - INFO - Epoch 46/100 - T.Loss: 1.0373 T.Acc: 0.4925 - V.Loss: 1.4352 V.Acc: 0.4595
+2026-01-24 21:00:11,080 - train - INFO - Epoch 47/100 - T.Loss: 1.0411 T.Acc: 0.4790 - V.Loss: 1.4327 V.Acc: 0.4464
+2026-01-24 21:00:42,055 - train - INFO - Epoch 48/100 - T.Loss: 1.0351 T.Acc: 0.5122 - V.Loss: 1.4314 V.Acc: 0.4512
+2026-01-24 21:01:13,811 - train - INFO - Epoch 49/100 - T.Loss: 1.0382 T.Acc: 0.5004 - V.Loss: 1.4219 V.Acc: 0.4429
+2026-01-24 21:01:45,561 - train - INFO - Epoch 50/100 - T.Loss: 1.0359 T.Acc: 0.4864 - V.Loss: 1.4267 V.Acc: 0.4607
+2026-01-24 21:02:16,578 - train - INFO - Epoch 51/100 - T.Loss: 1.1086 T.Acc: 0.4788 - V.Loss: 1.3642 V.Acc: 0.4429
+2026-01-24 21:02:47,587 - train - INFO - Epoch 52/100 - T.Loss: 1.1214 T.Acc: 0.4885 - V.Loss: 1.4714 V.Acc: 0.4417
+2026-01-24 21:03:19,105 - train - INFO - Epoch 53/100 - T.Loss: 1.1260 T.Acc: 0.4778 - V.Loss: 1.3947 V.Acc: 0.4321
+2026-01-24 21:03:50,208 - train - INFO - Epoch 54/100 - T.Loss: 1.1178 T.Acc: 0.4704 - V.Loss: 1.3850 V.Acc: 0.4429
+2026-01-24 21:04:21,558 - train - INFO - Epoch 55/100 - T.Loss: 1.1255 T.Acc: 0.4553 - V.Loss: 1.3975 V.Acc: 0.4286
+2026-01-24 21:04:53,278 - train - INFO - Epoch 56/100 - T.Loss: 1.0902 T.Acc: 0.4730 - V.Loss: 1.4147 V.Acc: 0.4476
+2026-01-24 21:05:24,724 - train - INFO - Epoch 57/100 - T.Loss: 1.1111 T.Acc: 0.4728 - V.Loss: 1.4421 V.Acc: 0.4286
+2026-01-24 21:05:55,674 - train - INFO - Epoch 58/100 - T.Loss: 1.0833 T.Acc: 0.4790 - V.Loss: 1.3994 V.Acc: 0.4417
+2026-01-24 21:06:27,037 - train - INFO - Epoch 59/100 - T.Loss: 1.0763 T.Acc: 0.4968 - V.Loss: 1.5052 V.Acc: 0.4417
+2026-01-24 21:06:58,428 - train - INFO - Epoch 60/100 - T.Loss: 1.0645 T.Acc: 0.4862 - V.Loss: 1.4291 V.Acc: 0.4345
+2026-01-24 21:07:29,689 - train - INFO - Epoch 61/100 - T.Loss: 1.0689 T.Acc: 0.4853 - V.Loss: 1.4180 V.Acc: 0.4595

@@ -1,0 +1,30 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# EEG Processing
+mne>=1.5.0
+scipy>=1.10.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Signal Processing
+pywavelets>=1.4.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+pandas>=2.0.0
+PyYAML>=6.0.0
+einops>=0.7.0
+
+# Experiment Tracking (optional)
+wandb>=0.15.0
