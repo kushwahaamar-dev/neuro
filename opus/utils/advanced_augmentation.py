@@ -212,22 +212,20 @@ class SpatialInterpolationAugmentor:
         self._init_electrode_positions()
     
     def _init_electrode_positions(self):
-        """Initialize approximate 2D electrode positions."""
-        # Simplified 8x8 grid layout
-        self.positions = np.zeros((64, 2))
-        for i in range(64):
-            self.positions[i] = [i % 8, i // 8]
-        
-        # Normalize
-        self.positions = (self.positions - self.positions.mean(0)) / self.positions.std(0)
-    
+        """Initialize approximate 2D electrode positions and precompute neighbors."""
+        idx = np.arange(64)
+        positions = np.column_stack([idx % 8, idx // 8]).astype(np.float64)
+        self.positions = (positions - positions.mean(0)) / positions.std(0)
+
+        diff = self.positions[:, None, :] - self.positions[None, :, :]
+        dists = np.linalg.norm(diff, axis=-1)
+        np.fill_diagonal(dists, np.inf)
+        self.neighbor_indices = np.argsort(dists, axis=1)[:, :self.n_neighbors]
+
     def _get_neighbors(self, ch_idx: int) -> np.ndarray:
         """Get indices of nearest neighbors."""
-        distances = np.linalg.norm(self.positions - self.positions[ch_idx], axis=1)
-        # Exclude self
-        distances[ch_idx] = np.inf
-        return np.argsort(distances)[:self.n_neighbors]
-    
+        return self.neighbor_indices[ch_idx]
+
     def augment(self, x: np.ndarray) -> np.ndarray:
         """
         Apply spatial interpolation augmentation.
@@ -238,21 +236,23 @@ class SpatialInterpolationAugmentor:
         Returns:
             Augmented data
         """
-        n_channels, n_timepoints = x.shape
+        n_channels, _ = x.shape
+        n_active = min(n_channels, 64)
         augmented = x.copy()
-        
-        for ch in range(min(n_channels, 64)):
-            neighbors = self._get_neighbors(ch)
-            
-            # Random interpolation weights
-            weights = np.random.randn(self.n_neighbors) * self.shift_std
-            weights = np.clip(weights, -0.3, 0.3)
-            
-            # Interpolate
-            for i, neighbor in enumerate(neighbors):
-                if neighbor < n_channels:
-                    augmented[ch] += weights[i] * (x[neighbor] - x[ch])
-        
+
+        neighbors = self.neighbor_indices[:n_active]  # (n_active, k)
+        weights = np.clip(
+            np.random.randn(n_active, self.n_neighbors) * self.shift_std,
+            -0.3,
+            0.3,
+        )
+        valid = neighbors < n_channels
+        weights = np.where(valid, weights, 0.0)
+        safe_neighbors = np.where(valid, neighbors, 0)
+
+        neighbor_signals = x[safe_neighbors]  # (n_active, k, T)
+        delta = np.einsum('ck,ckt->ct', weights, neighbor_signals) - weights.sum(axis=1, keepdims=True) * x[:n_active]
+        augmented[:n_active] += delta
         return augmented
 
 

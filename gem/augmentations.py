@@ -1,37 +1,40 @@
 
 import numpy as np
-import torch
+
 
 class AugmentationPipeline:
     def __init__(self, p=0.5):
         self.p = p
 
     def __call__(self, x):
-        # x is numpy array (64, 656)
-        
+        # Supports (C, T) or (1, C, T) without mutating caller's array
+        x = np.array(x, copy=True)
+        n_channels = x.shape[-2]
+        n_timepoints = x.shape[-1]
+
         # 1. Random Gaussian Noise
         if np.random.random() < self.p:
-            noise = np.random.normal(0, 0.05, x.shape) # mean 0, std 0.05
+            noise = np.random.normal(0, 0.05, x.shape).astype(x.dtype, copy=False)
             x = x + noise
-            
+
         # 2. Channel Dropout (Visual Cortex Blindness Simulation)
-        # Randomly zero out 1-5 channels
-        if np.random.random() < self.p:
-            num_drop = np.random.randint(1, 6)
-            channels = np.random.choice(x.shape[0], num_drop, replace=False)
-            x[channels, :] = 0
-            
+        if np.random.random() < self.p and n_channels > 0:
+            max_drop = min(5, n_channels)
+            num_drop = np.random.randint(1, max_drop + 1)
+            channels = np.random.choice(n_channels, num_drop, replace=False)
+            x[..., channels, :] = 0
+
         # 3. Time Shift (Jitter)
-        if np.random.random() < self.p:
-            shift = np.random.randint(-20, 20)
+        if np.random.random() < self.p and n_timepoints > 1:
+            max_shift = min(20, n_timepoints - 1)
+            shift = np.random.randint(-max_shift, max_shift + 1)
+            pad_width = [(0, 0)] * (x.ndim - 1)
             if shift > 0:
-                # Shift right, pad left with zero
-                x = np.pad(x[:, :-shift], ((0, 0), (shift, 0)), mode='constant')
+                x = np.pad(x[..., :-shift], pad_width + [(shift, 0)], mode='constant')
             elif shift < 0:
-                # Shift left, pad right with zero
                 shift = abs(shift)
-                x = np.pad(x[:, shift:], ((0, 0), (0, shift)), mode='constant')
-                
+                x = np.pad(x[..., shift:], pad_width + [(0, shift)], mode='constant')
+
         return x
 
 def get_transforms(mode='train'):

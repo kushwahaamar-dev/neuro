@@ -98,49 +98,28 @@ def main():
         # Yes, dataset.py now does Per-Sample normalization, so it is consistent.
         ds = NeuroTrackDataset([fpath], mode='test')
         loader = torch.utils.data.DataLoader(ds, batch_size=Config.BATCH_SIZE, shuffle=False)
-        
-        all_probs = []
-        
-        # We need to collect probabilities for the whole file
-        # ROCKET needs full array if possible or batch
-        
-        # Strategy:
-        # 1. Get ROCKET probs for entire X (efficient)
-        # 2. Get DL probs per batch
-        
-        X_full = ds.X # Numpy (N, C, T)
-        N = X_full.shape[0]
-        
-        # Initialize final probs
-        final_probs = np.zeros((N, Config.NUM_CLASSES))
-        
-        # Predict ROCKET
-        
+        X_full = ds.X
+
         # Predict Deep Models
         dl_probs_list = []
         with torch.no_grad():
-             for inputs in loader:
+            for inputs in loader:
                 inputs = inputs.to(device)
-                
-                # Robust Dimension Check
                 if inputs.ndim == 3:
-                     inputs = inputs.unsqueeze(1)
-                     
+                    inputs = inputs.unsqueeze(1)
+
                 batch_p = np.zeros((inputs.size(0), Config.NUM_CLASSES))
-                count = 0
-                
                 for name, model in models.items():
-                    if name == "ROCKET": continue
-                    
+                    if name == "ROCKET":
+                        continue
                     w = weights.get(name, 1.0) if weights else 1.0
                     out = model(inputs)
                     p = F.softmax(out, dim=1).cpu().numpy()
                     batch_p += w * p
-                    
+
                 dl_probs_list.append(batch_p)
-                
-        dl_probs = np.concatenate(dl_probs_list, axis=0)
-        final_probs = dl_probs
+
+        final_probs = np.concatenate(dl_probs_list, axis=0)
         
         # Add ROCKET contribution (Only once)
         if "ROCKET" in models:

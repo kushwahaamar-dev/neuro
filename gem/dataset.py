@@ -122,13 +122,14 @@ def get_train_val_files(data_path, val_subjects=10):
     # Escape path for glob because it contains brackets
     search_path = os.path.join(glob.escape(data_path), "X_train_*.npy")
     all_x = glob.glob(search_path)
-    
-    # Sort to ensure reproducibility
-    # Extract ID to sort numerically
-    # Basename might be X_train_1.npy
+
+    # Sort numerically by subject ID to ensure reproducibility
     all_x.sort(key=lambda x: int(os.path.basename(x).split('_')[2].split('.')[0]))
-    
-    train_files = all_x[:-val_subjects]
-    val_files = all_x[-val_subjects:]
-    
-    return train_files, val_files
+
+    if val_subjects < 0 or val_subjects > len(all_x):
+        raise ValueError(f"val_subjects ({val_subjects}) must be in [0, {len(all_x)}]")
+    if val_subjects == 0:
+        return list(all_x), []
+
+    split_idx = len(all_x) - val_subjects
+    return all_x[:split_idx], all_x[split_idx:]

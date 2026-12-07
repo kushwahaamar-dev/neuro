@@ -27,14 +27,14 @@ from sklearn.preprocessing import StandardScaler
 try:
     import xgboost as xgb
     HAS_XGB = True
-except ImportError:
+except Exception:
     xgb = None
     HAS_XGB = False
 
 try:
     import lightgbm as lgb
     HAS_LGB = True
-except ImportError:
+except Exception:
     lgb = None
     HAS_LGB = False
 
@@ -252,8 +252,20 @@ class EnsembleClassifier:
             else:
                 self.models.append(model)
         
-        self.weights = weights if weights else [1.0] * len(self.models)
-        self.weights = np.array(self.weights) / sum(self.weights)  # Normalize
+        raw_weights = np.array(
+            weights if weights is not None else [1.0] * len(self.models),
+            dtype=np.float64,
+        )
+        if len(raw_weights) != len(self.models):
+            raise ValueError(
+                f"Expected {len(self.models)} weights, got {len(raw_weights)}"
+            )
+        if len(raw_weights) > 0:
+            if np.any(raw_weights < 0) or np.sum(raw_weights) <= 0:
+                raise ValueError("Ensemble weights must be non-negative with positive sum")
+            self.weights = raw_weights / np.sum(raw_weights)
+        else:
+            self.weights = raw_weights
         
         self.meta_learner = None
         if voting == 'stacking':
@@ -283,36 +295,38 @@ class EnsembleClassifier:
     def predict_proba(self, X: np.ndarray) -> np.ndarray:
         """Get ensemble probability predictions."""
         all_probs = []
-        
-        for model in self.models:
+        valid_indices = []
+
+        for idx, model in enumerate(self.models):
             try:
                 probs = model.predict_proba(X)
                 all_probs.append(probs)
+                valid_indices.append(idx)
             except Exception as e:
                 print(f"Warning: Model prediction failed: {e}")
                 continue
-        
+
         if not all_probs:
             raise ValueError("All models failed to predict")
-        
-        all_probs = np.array(all_probs)  # (n_models, n_samples, n_classes)
-        
+
+        all_probs = np.array(all_probs)  # (n_valid_models, n_samples, n_classes)
+
         if self.voting == 'soft':
-            # Simple average
             return np.mean(all_probs, axis=0)
-        
+
         elif self.voting == 'weighted':
-            # Weighted average
-            weighted_probs = np.zeros_like(all_probs[0])
-            for i, probs in enumerate(all_probs):
-                weighted_probs += self.weights[i] * probs
-            return weighted_probs
-        
+            active_weights = self.weights[valid_indices]
+            weight_sum = np.sum(active_weights)
+            if weight_sum <= 0:
+                active_weights = np.full(len(valid_indices), 1.0 / len(valid_indices))
+            else:
+                active_weights = active_weights / weight_sum
+            return np.tensordot(active_weights, all_probs, axes=([0], [0]))
+
         elif self.voting == 'stacking':
-            # Meta-learner
-            meta_features = np.hstack(all_probs.transpose(1, 0, 2).reshape(X.shape[0], -1))
+            meta_features = all_probs.transpose(1, 0, 2).reshape(X.shape[0], -1)
             return self.meta_learner.predict_proba(meta_features)
-        
+
         else:
             raise ValueError(f"Unknown voting method: {self.voting}")
     

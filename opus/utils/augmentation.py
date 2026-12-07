@@ -112,11 +112,14 @@ class EEGAugmentor:
         Similar to SpecAugment for audio, helps with temporal robustness.
         """
         n_timepoints = x.shape[-1]
-        mask_length = random.randint(1, self.temporal_mask_max)
+        max_len = min(self.temporal_mask_max, n_timepoints)
+        if max_len <= 0:
+            return x.clone()
+        mask_length = random.randint(1, max_len)
         mask_start = random.randint(0, n_timepoints - mask_length)
-        
+
         x_masked = x.clone()
-        x_masked[:, mask_start:mask_start + mask_length] = 0
+        x_masked[..., mask_start:mask_start + mask_length] = 0
         return x_masked
     
     def amplitude_scale(self, x: torch.Tensor) -> torch.Tensor:
